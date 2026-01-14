@@ -1,0 +1,2 @@
+-- Reservado para binds futuros.
+-- Ej: abrir menú GTNX, panel staff, etc.

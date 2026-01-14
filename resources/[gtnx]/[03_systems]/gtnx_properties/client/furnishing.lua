@@ -1,0 +1,1 @@
+-- Placeholder furnishing (lo hacemos después pro con placement + DB + permissions)

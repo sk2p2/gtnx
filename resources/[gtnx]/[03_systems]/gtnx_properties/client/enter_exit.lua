@@ -1,0 +1,1 @@
+-- (separado para futuro: animaciones, locks, sonidos, etc.)

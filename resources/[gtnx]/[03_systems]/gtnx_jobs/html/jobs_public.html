@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Jobs</title>
+  <link rel="stylesheet" href="jobs_public.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="logo">GTNX</div>
+          <div class="sub" id="title">Empleos (RP)</div>
+        </div>
+        <div class="meta">
+          <button class="btn ghost" id="close">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="jobs">Trabajos</button>
+        <button class="tab" data-tab="me">Mi Estado</button>
+        <button class="tab" data-tab="task">Tarea</button>
+      </div>
+
+      <div class="content">
+        <div id="tabJobs" class="panel">
+          <div class="bar"><input id="q" placeholder="Buscar trabajo…" /></div>
+          <div id="jobs" class="list"></div>
+        </div>
+
+        <div id="tabMe" class="panel hidden">
+          <div class="grid">
+            <div class="box">
+              <div class="title">Estado</div>
+              <div id="me" class="list"></div>
+              <div class="foot">
+                <button class="btn" id="clockIn">Clock-in</button>
+                <button class="btn" id="clockOut">Clock-out</button>
+                <button class="btn danger" id="quit">Renunciar</button>
+              </div>
+            </div>
+            <div class="box">
+              <div class="title">Stats</div>
+              <div id="stats" class="list"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tabTask" class="panel hidden">
+          <div class="title">Tarea activa</div>
+          <div id="task" class="list"></div>
+          <div class="foot">
+            <button class="btn" id="taskStart">Buscar tarea</button>
+          </div>
+          <div class="hint">La validación se hace en el punto (marker) con E.</div>
+        </div>
+      </div>
+
+      <div class="out" id="out"></div>
+    </div>
+  </div>
+
+  <script src="jobs_public.js"></script>
+</body>
+</html>

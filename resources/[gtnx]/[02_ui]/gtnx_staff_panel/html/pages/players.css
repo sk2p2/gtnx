@@ -1,0 +1,88 @@
+.grid{ display:grid; grid-template-columns: 1.2fr .8fr; gap: 12px; }
+
+.card{
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 18px;
+  padding: 14px;
+}
+.title{ font-weight: 1000; font-size: 14px; }
+.text{ margin-top: 8px; font-size: 13px; color: rgba(255,255,255,.72); line-height: 1.35; }
+.actions{ margin-top: 12px; display:flex; gap: 10px; flex-wrap: wrap; }
+
+.btnSmall{
+  padding:10px 12px; border-radius:14px;
+  border:1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.10);
+  color: rgba(255,255,255,.92);
+  cursor:pointer;
+}
+.btnSmall:hover{ background: rgba(255,255,255,.12); }
+.btnSmall.danger{
+  border-color: rgba(255,140,140,.25);
+  background: rgba(255,140,140,.10);
+}
+
+.input{
+  flex:1;
+  padding: 10px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.08);
+  color: rgba(255,255,255,.92);
+  outline:none;
+  min-width: 220px;
+}
+.sel{
+  padding: 10px 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.08);
+  color: rgba(255,255,255,.92);
+}
+
+.meta{ margin-top: 10px; font-size: 12px; color: rgba(255,255,255,.60); }
+
+.list{ margin-top: 10px; display:flex; flex-direction: column; gap: 8px; }
+.p{
+  padding: 10px 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(0,0,0,.10);
+  display:flex;
+  justify-content: space-between;
+  gap: 10px;
+  cursor:pointer;
+}
+.p:hover{ background: rgba(0,0,0,.14); }
+.p.active{
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.14);
+}
+.p .left{ display:flex; flex-direction: column; gap: 2px; }
+.p .name{ font-weight: 1000; font-size: 13px; }
+.p .meta2{ font-size: 12px; color: rgba(255,255,255,.65); }
+.p .right{
+  text-align:right;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: rgba(255,255,255,.70);
+  max-width: 45%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.form{ margin-top: 12px; display:flex; flex-direction: column; gap: 10px; }
+.row{
+  display:flex; align-items:center; gap: 10px;
+  padding: 10px 10px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(0,0,0,.10);
+}
+.row span{
+  min-width: 110px;
+  font-size: 12px;
+  color: rgba(255,255,255,.72);
+}

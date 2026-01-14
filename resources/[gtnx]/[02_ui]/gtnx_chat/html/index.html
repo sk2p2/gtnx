@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GTNX Chat</title>
+  <link rel="stylesheet" href="chat.css" />
+</head>
+<body>
+  <div id="wrap" class="wrap hidden">
+    <div id="messages" class="messages"></div>
+
+    <div class="inputRow">
+      <select id="channel" class="channel">
+        <option value="ic">IC</option>
+        <option value="ooc">OOC</option>
+        <option value="low">Bajo</option>
+        <option value="shout">Grito</option>
+        <option value="staff">Staff</option>
+      </select>
+      <input id="input" class="input" maxlength="160" placeholder="Escribí y Enter..." />
+    </div>
+  </div>
+
+  <audio id="snd" src="assets/chat_sounds.ogg" preload="auto"></audio>
+  <script src="chat.js"></script>
+</body>
+</html>

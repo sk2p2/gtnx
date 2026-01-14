@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Phone</title>
+  <link rel="stylesheet" href="phone.css"/>
+</head>
+<body>
+  <!-- Sin overlay gigante: solo el teléfono -->
+  <div id="phone" class="phone hidden" aria-hidden="true">
+    <div class="frame">
+      <div class="notch"></div>
+
+      <div class="statusbar">
+        <div class="sb-left">
+          <span id="sbTime">00:00</span>
+        </div>
+        <div class="sb-right">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="pill" id="myNumber">+—</span>
+        </div>
+      </div>
+
+      <div class="topline">
+        <div class="appname">
+          <div class="logo">GTNX</div>
+          <div class="sub" id="title">Phone</div>
+        </div>
+        <button class="iconbtn" id="close" title="Cerrar">✕</button>
+      </div>
+
+      <div class="screen">
+        <!-- SMS -->
+        <div id="scrSms" class="scr">
+          <div class="split">
+            <div class="pane left">
+              <div class="pane-head">
+                <b>Chats</b>
+                <button class="mini" id="refreshThreads">↻</button>
+              </div>
+              <div id="threads" class="list"></div>
+            </div>
+
+            <div class="pane right">
+              <div class="pane-head">
+                <b id="threadTitle">Mensajes</b>
+                <button class="mini" id="markRead">✓</button>
+              </div>
+              <div id="messages" class="list"></div>
+              <div class="composer">
+                <input id="smsTo" placeholder="Número destino"/>
+                <input id="smsBody" placeholder="Escribir SMS…"/>
+                <button class="send" id="sendSms">➤</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACTS -->
+        <div id="scrContacts" class="scr hidden">
+          <div class="toolbar">
+            <input id="cName" placeholder="Nombre"/>
+            <input id="cNumber" placeholder="Número"/>
+          </div>
+          <div class="toolbar">
+            <input id="cNote" placeholder="Nota (opcional)"/>
+            <button class="btn" id="addContact">Agregar</button>
+            <button class="btn" id="refreshContacts">↻</button>
+          </div>
+          <div id="contacts" class="list"></div>
+        </div>
+
+        <!-- TWATTER -->
+        <div id="scrTw" class="scr hidden">
+          <div class="toolbar">
+            <input id="handle" placeholder="Handle (pity_01)"/>
+            <button class="btn" id="setHandle">Set</button>
+            <button class="btn" id="refreshTw">↻</button>
+          </div>
+          <div class="toolbar">
+            <input id="twBody" placeholder="Post IC…"/>
+            <button class="btn" id="postTw">Post</button>
+          </div>
+          <div id="twFeed" class="list"></div>
+        </div>
+
+        <!-- ADS -->
+        <div id="scrAds" class="scr hidden">
+          <div class="toolbar">
+            <input id="adBody" placeholder="Clasificado IC…"/>
+            <button class="btn" id="postAd">Publicar</button>
+            <button class="btn" id="refreshAds">↻</button>
+          </div>
+          <div id="ads" class="list"></div>
+        </div>
+
+        <!-- DISPATCH -->
+        <div id="scrDispatch" class="scr hidden">
+          <div class="toolbar">
+            <select id="dChannel">
+              <option value="911">911</option>
+              <option value="311">311</option>
+            </select>
+            <input id="dBody" placeholder="Motivo / situación…"/>
+            <button class="btn" id="callDispatch">Enviar</button>
+            <button class="btn" id="refreshDispatch">Hist</button>
+          </div>
+          <div id="dispatch" class="list"></div>
+          <div class="hint">Se envía tu ubicación actual.</div>
+        </div>
+      </div>
+
+      <!-- Bottom dock -->
+      <div class="dock">
+        <button class="dockbtn active" data-tab="sms" title="SMS">💬</button>
+        <button class="dockbtn" data-tab="contacts" title="Contactos">👥</button>
+        <button class="dockbtn" data-tab="tw" title="Twatter">🛰️</button>
+        <button class="dockbtn" data-tab="ads" title="Clasificados">🧾</button>
+        <button class="dockbtn" data-tab="dispatch" title="911/311">🚨</button>
+      </div>
+
+      <div class="toast" id="out"></div>
+    </div>
+  </div>
+
+  <script src="phone.js"></script>
+</body>
+</html>

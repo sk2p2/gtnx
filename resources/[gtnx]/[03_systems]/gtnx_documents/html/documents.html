@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Documents</title>
+  <link rel="stylesheet" href="documents.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="shell">
+      <aside class="side">
+        <div class="brand">
+          <div class="logo">GTNX</div>
+          <div class="sub">Documents</div>
+        </div>
+
+        <div class="box">
+          <div class="k">Titular</div>
+          <div class="v" id="fullName">—</div>
+          <div class="mini" id="ownerId">—</div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="id">ID</button>
+          <button class="tab" data-tab="licenses">Licencias</button>
+          <button class="tab" data-tab="records">Registros</button>
+        </div>
+
+        <div class="actions">
+          <button class="btn" id="close">Cerrar</button>
+        </div>
+
+        <div class="hint">Comandos: /docs /showid /showlic</div>
+      </aside>
+
+      <main class="main">
+        <div class="top">
+          <div class="title" id="title">ID</div>
+          <div class="out" id="out"></div>
+        </div>
+
+        <div class="panel" id="panelId">
+          <div class="card">
+            <div class="row">
+              <div class="label">Nombre</div>
+              <div class="value" id="idName">—</div>
+            </div>
+            <div class="row">
+              <div class="label">Nacimiento</div>
+              <div class="value" id="idDob">—</div>
+            </div>
+            <div class="row">
+              <div class="label">Sexo</div>
+              <div class="value" id="idSex">—</div>
+            </div>
+            <div class="row">
+              <div class="label">Nacionalidad</div>
+              <div class="value" id="idNat">—</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel hidden" id="panelLic">
+          <div class="sectionTitle">Licencias</div>
+          <div class="list" id="licList"></div>
+        </div>
+
+        <div class="panel hidden" id="panelRec">
+          <div class="sectionTitle">Registros</div>
+          <div class="mini">Nota: si no tenés permiso, solo vas a ver los tuyos (o ninguno si el doc no incluye full).</div>
+          <div class="list" id="recList"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="documents.js"></script>
+</body>
+</html>

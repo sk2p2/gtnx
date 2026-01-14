@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Apartments</title>
+  <link rel="stylesheet" href="apartments_public.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="shell">
+      <aside class="side">
+        <div class="brand">
+          <div class="logo">GTNX</div>
+          <div class="sub">Apartments</div>
+        </div>
+
+        <div class="sideBox">
+          <div class="k">Tu unidad</div>
+          <div class="v" id="myUnit">—</div>
+          <div class="mini" id="myUnitMeta">—</div>
+        </div>
+
+        <div class="actions">
+          <button class="btn ghost" id="btnRefresh">Actualizar</button>
+          <button class="btn" id="btnClose">Cerrar</button>
+        </div>
+
+        <div class="hint">Tip: abrí el catálogo con /apartments</div>
+      </aside>
+
+      <main class="main">
+        <div class="top">
+          <div class="title">Catálogo</div>
+          <input id="q" class="search" placeholder="Buscar edificio / unidad..." />
+        </div>
+
+        <div class="grid">
+          <div class="list" id="list"></div>
+
+          <div class="card" id="card">
+            <div class="cardTitle" id="cTitle">Seleccioná una unidad</div>
+            <div class="cardMeta" id="cMeta">—</div>
+
+            <div class="kv" id="kv"></div>
+
+            <div class="cardActions">
+              <button class="btn" id="btnBuy" disabled>Comprar</button>
+              <button class="btn" id="btnRent" disabled>Alquilar</button>
+              <button class="btn ghost" id="btnKeys" disabled>Llaves</button>
+              <button class="btn ghost" id="btnStorage" disabled>Storage</button>
+            </div>
+
+            <div class="out" id="out"></div>
+
+            <div class="keys hidden" id="keysPane">
+              <div class="keysTitle">Llaves</div>
+              <div class="keysRow">
+                <input id="kOwner" class="search" placeholder="ownerId del invitado (license:...)" />
+                <select id="kRole" class="sel">
+                  <option value="guest">guest</option>
+                  <option value="family">family</option>
+                  <option value="staff">staff</option>
+                </select>
+                <button class="btn" id="btnGrant">Dar</button>
+              </div>
+              <div class="keysList" id="keysList"></div>
+            </div>
+
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="apartments_public.js"></script>
+</body>
+</html>

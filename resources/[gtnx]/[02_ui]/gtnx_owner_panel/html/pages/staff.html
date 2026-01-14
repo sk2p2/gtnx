@@ -1,0 +1,42 @@
+<div class="grid">
+  <div class="card">
+    <div class="title">Staff Control</div>
+    <div class="text">Ver online + set role + grant/revoke caps.</div>
+
+    <div class="actions">
+      <button class="btnSmall" id="btnLoad">Cargar Online</button>
+    </div>
+
+    <div class="meta" id="out"></div>
+
+    <div class="form">
+      <div class="row">
+        <span>Target (ID o identifier)</span>
+        <input id="target" class="input" placeholder="ej: 12 o fivem:xxxx" />
+      </div>
+
+      <div class="row">
+        <span>Role</span>
+        <input id="roleId" class="input" placeholder="owner/admin/mod/helper/user" />
+        <button class="btnSmall" id="btnSetRole">Set</button>
+      </div>
+
+      <div class="row">
+        <span>Cap</span>
+        <input id="cap" class="input" placeholder="gtnx.staff.punish" />
+      </div>
+
+      <div class="row">
+        <span>Expires (seg)</span>
+        <input id="exp" class="input" placeholder="0 = no expira" />
+        <button class="btnSmall" id="btnGrant">Grant</button>
+        <button class="btnSmall danger" id="btnRevoke">Revoke</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="title">Online Players</div>
+    <div class="list" id="list"></div>
+  </div>
+</div>

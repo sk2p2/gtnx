@@ -1,0 +1,39 @@
+<div class="grid">
+  <div class="card">
+    <div class="title">Economy Controls</div>
+    <div class="text">Multipliers globales por convar replicada (setr).</div>
+
+    <div class="form">
+      <label class="row">
+        <span>priceMultiplier</span>
+        <input id="price" class="input" placeholder="0.50 a 3.00" />
+      </label>
+      <label class="row">
+        <span>payoutMultiplier</span>
+        <input id="payout" class="input" placeholder="0.50 a 3.00" />
+      </label>
+      <label class="row">
+        <span>taxMultiplier</span>
+        <input id="tax" class="input" placeholder="0.50 a 3.00" />
+      </label>
+
+      <div class="actions">
+        <button class="btnSmall" id="btnApply">Aplicar</button>
+      </div>
+
+      <div class="meta" id="out"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="title">Notas</div>
+    <div class="text">
+      Los sistemas (shops/tax/paychecks) deberían leer:
+      <div class="code">
+        gtnx:econ:priceMultiplier<br/>
+        gtnx:econ:payoutMultiplier<br/>
+        gtnx:econ:taxMultiplier
+      </div>
+    </div>
+  </div>
+</div>

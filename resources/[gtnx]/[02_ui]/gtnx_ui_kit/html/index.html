@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX UI Kit</title>
+  <link rel="stylesheet" href="ui.css"/>
+</head>
+<body>
+  <!-- Toasts -->
+  <div id="toasts" class="toasts"></div>
+
+  <!-- Progress -->
+  <div id="progressWrap" class="progressWrap hidden">
+    <div class="progressCard">
+      <div class="progressTop">
+        <div class="spinner" id="progressSpinner"></div>
+        <div class="progressLabel" id="progressLabel">Cargando…</div>
+      </div>
+      <div class="bar hidden" id="progressBarWrap">
+        <div class="barFill" id="progressBar"></div>
+      </div>
+      <div class="progressMeta" id="progressMeta"></div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modalWrap" class="modalWrap hidden">
+    <div class="modalCard">
+      <div class="modalHead">
+        <div class="modalTitle" id="modalTitle">Título</div>
+        <button class="iconBtn" id="modalX" aria-label="Cerrar">
+          <span>×</span>
+        </button>
+      </div>
+
+      <div class="modalBody">
+        <div class="modalText" id="modalText">Texto</div>
+
+        <div class="prompt hidden" id="promptWrap">
+          <input id="promptInput" class="input" placeholder="Escribí..." />
+          <div class="hint" id="promptHint"></div>
+        </div>
+      </div>
+
+      <div class="modalActions" id="modalActions"></div>
+    </div>
+  </div>
+
+  <script src="ui.js"></script>
+</body>
+</html>

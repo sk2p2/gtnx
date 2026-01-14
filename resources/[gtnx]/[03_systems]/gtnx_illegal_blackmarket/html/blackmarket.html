@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Blackmarket</title>
+  <link rel="stylesheet" href="blackmarket.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="logo">GTNX</div>
+          <div class="sub" id="title">Black Market</div>
+        </div>
+        <div class="meta">
+          <div class="pill" id="wallet">wallet: dirty</div>
+          <div class="pill" id="heat">heat: 0</div>
+          <button class="btn ghost" id="close">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <div class="bar">
+            <input id="q" placeholder="Buscar…" />
+            <select id="cat"></select>
+          </div>
+          <div class="list" id="items"></div>
+        </div>
+
+        <div class="panel">
+          <div class="tabs">
+            <button class="tab active" data-tab="cart">Carrito</button>
+            <button class="tab" data-tab="launder">Lavado</button>
+          </div>
+
+          <div id="tabCart" class="tabPanel">
+            <div class="list" id="cart"></div>
+            <div class="foot">
+              <div class="tot">Total: <span id="total">$0</span></div>
+              <button class="btn" id="buy">Comprar</button>
+            </div>
+          </div>
+
+          <div id="tabLaunder" class="tabPanel hidden">
+            <div class="launderBox">
+              <div class="k">Monto (dinero sucio)</div>
+              <input id="launderAmt" type="number" min="0" step="1000" placeholder="50000"/>
+              <button class="btn" id="launderBtn">Iniciar lavado</button>
+              <div class="small">Se cobra comisión y puede haber riesgo (RP).</div>
+            </div>
+          </div>
+
+          <div class="out" id="out"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="blackmarket.js"></script>
+</body>
+</html>

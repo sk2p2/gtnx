@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Staff Panel</title>
+  <link rel="stylesheet" href="staff.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="shell">
+      <aside class="side">
+        <div class="brand">
+          <div class="logo">GTNX</div>
+          <div class="sub">Staff Panel</div>
+        </div>
+
+        <nav class="nav" id="nav"></nav>
+
+        <div class="sideBottom">
+          <div class="hint">F10 abre • ESC cierra</div>
+          <button class="btn ghost" id="btnClose">Cerrar</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="topbar">
+          <div class="crumb" id="crumb">Dashboard</div>
+          <div class="status" id="status">Listo</div>
+        </div>
+
+        <section class="page" id="page"></section>
+      </main>
+    </div>
+  </div>
+
+  <script src="staff.js"></script>
+</body>
+</html>

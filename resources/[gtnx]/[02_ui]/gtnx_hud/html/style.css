@@ -1,0 +1,25 @@
+:root{
+  --font: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  --text: rgba(255,255,255,.92);
+  --muted: rgba(255,255,255,.65);
+  --panel: rgba(16,16,20,.45);
+  --panel2: rgba(16,16,20,.70);
+  --stroke: rgba(255,255,255,.10);
+  --shadow: 0 10px 30px rgba(0,0,0,.35);
+  --r: 18px;
+}
+
+*{ box-sizing: border-box; }
+body{
+  margin:0;
+  font-family: var(--font);
+  background: transparent;
+  color: var(--text);
+  overflow: hidden;
+}
+
+.root{
+  position: fixed;
+  inset: 0;
+  pointer-events: none; /* HUD no bloquea el juego */
+}

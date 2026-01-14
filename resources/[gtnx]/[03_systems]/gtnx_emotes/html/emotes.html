@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Emotes</title>
+  <link rel="stylesheet" href="emotes.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="shell">
+      <div class="head">
+        <div>
+          <div class="logo">GTNX</div>
+          <div class="sub" id="title">Emotes</div>
+        </div>
+        <div class="headActions">
+          <button class="btn ghost" id="stop">Stop</button>
+          <button class="btn ghost" id="close">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="bar">
+        <input id="q" placeholder="Buscar emote…" />
+        <button class="btn" id="favToggle">★ Favoritos</button>
+      </div>
+
+      <div class="list" id="list"></div>
+      <div class="hint">Tip: /e <emote> · /e c · BACKSPACE para cancelar</div>
+    </div>
+  </div>
+
+  <script src="emotes.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Inventory</title>
+  <link rel="stylesheet" href="inventory.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="logo">GTNX</div>
+          <div class="sub" id="title">Inventario</div>
+        </div>
+        <div class="meta">
+          <div class="pill" id="weight">0.0 / 0.0 kg</div>
+          <button class="btn ghost" id="close">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="bar">
+        <input id="q" placeholder="Buscar…" />
+        <button class="btn" id="craftBtn">Craft</button>
+      </div>
+
+      <div class="grid">
+        <div class="panel">
+          <div class="title">Jugador</div>
+          <div id="slots" class="slots"></div>
+        </div>
+        <div class="panel">
+          <div class="title">Contenedor</div>
+          <div id="containerSlots" class="slots"></div>
+          <div class="hint">Container UI base (transfer full lo hacemos en la próxima).</div>
+        </div>
+      </div>
+
+      <div id="craft" class="craft hidden">
+        <div class="craftHead">
+          <div class="title">Crafting</div>
+          <button class="btn ghost" id="craftClose">Cerrar</button>
+        </div>
+        <div id="recipes" class="list"></div>
+      </div>
+
+      <div class="out" id="out"></div>
+    </div>
+  </div>
+
+  <script src="inventory.js"></script>
+</body>
+</html>

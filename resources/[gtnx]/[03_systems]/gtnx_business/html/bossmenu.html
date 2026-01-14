@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Boss Menu</title>
+  <link rel="stylesheet" href="bossmenu.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="shell">
+      <aside class="side">
+        <div class="brand">
+          <div class="logo">GTNX</div>
+          <div class="sub">Boss Menu</div>
+        </div>
+
+        <div class="box">
+          <div class="k">Negocio</div>
+          <div class="v" id="bizName">—</div>
+          <div class="mini" id="bizMeta">—</div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="overview">Overview</button>
+          <button class="tab" data-tab="employees">Empleados</button>
+          <button class="tab" data-tab="stock">Stock</button>
+          <button class="tab" data-tab="invoices">Facturas</button>
+        </div>
+
+        <div class="actions">
+          <button class="btn ghost" id="btnReload">Actualizar</button>
+          <button class="btn" id="btnClose">Cerrar</button>
+        </div>
+
+        <div class="hint">Tip: /boss &lt;bizId&gt;</div>
+      </aside>
+
+      <main class="main">
+        <div class="top">
+          <div class="title" id="title">Overview</div>
+          <div class="out" id="out"></div>
+        </div>
+
+        <div class="panel" id="panelOverview">
+          <div class="rowCard">
+            <div class="rowTitle">Wallet</div>
+            <div class="rowValue" id="wallet">—</div>
+          </div>
+          <div class="rowCard">
+            <div class="rowTitle">Rol</div>
+            <div class="rowValue" id="role">—</div>
+          </div>
+          <div class="rowCard">
+            <div class="rowTitle">Estado</div>
+            <div class="rowValue" id="enabled">—</div>
+          </div>
+        </div>
+
+        <div class="panel hidden" id="panelEmployees">
+          <div class="sectionTitle">Empleados</div>
+          <div class="grid2">
+            <input id="empOwner" class="input" placeholder="ownerId (license:...)" />
+            <select id="empRole" class="input">
+              <option value="employee">employee</option>
+              <option value="manager">manager</option>
+            </select>
+            <input id="empWage" class="input" placeholder="wage" value="0" />
+            <button class="btn" id="btnHire">Contratar/Actualizar</button>
+          </div>
+          <div class="list" id="empList"></div>
+        </div>
+
+        <div class="panel hidden" id="panelStock">
+          <div class="sectionTitle">Stock</div>
+          <div class="grid3">
+            <input id="sItem" class="input" placeholder="item (water)" />
+            <input id="sLabel" class="input" placeholder="label (Agua)" />
+            <input id="sPrice" class="input" placeholder="precio buy" />
+            <input id="sSell" class="input" placeholder="precio sell (opcional)" value="0"/>
+            <input id="sQty" class="input" placeholder="stock" />
+            <button class="btn" id="btnStock">Guardar</button>
+          </div>
+          <div class="list" id="stockList"></div>
+        </div>
+
+        <div class="panel hidden" id="panelInvoices">
+          <div class="sectionTitle">Facturar jugador</div>
+          <div class="grid2">
+            <input id="invOwner" class="input" placeholder="ownerId destino (license:...)" />
+            <input id="invAmount" class="input" placeholder="monto" />
+            <input id="invReason" class="input" placeholder="razón" value="servicio"/>
+            <button class="btn" id="btnInvoice">Crear factura</button>
+          </div>
+          <div class="mini" id="invOut"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="bossmenu.js"></script>
+</body>
+</html>

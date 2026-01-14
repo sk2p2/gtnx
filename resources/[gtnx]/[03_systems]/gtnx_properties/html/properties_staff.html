@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Properties Staff</title>
+  <link rel="stylesheet" href="properties_staff.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="card">
+      <div class="head">
+        <div>
+          <div class="title">GTNX · Properties</div>
+          <div class="sub" id="subtitle">Panel Staff</div>
+        </div>
+        <div class="actions">
+          <button class="btn" id="refresh">Actualizar</button>
+          <button class="btn ghost" id="close">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="stats" id="stats"></div>
+
+      <div class="grid">
+        <div class="box">
+          <div class="boxhead">
+            <b>Propiedades</b>
+            <input id="q" placeholder="Buscar por label / id…"/>
+          </div>
+          <div class="list" id="list"></div>
+        </div>
+
+        <div class="box">
+          <div class="boxhead">
+            <b>Crear / Editar</b>
+            <span class="pill" id="mode">CREATE</span>
+          </div>
+
+          <div class="form">
+            <div class="row2">
+              <input id="id" placeholder="ID (solo editar)"/>
+              <input id="label" placeholder="Label"/>
+            </div>
+
+            <div class="row2">
+              <select id="ptype"></select>
+              <select id="interior"></select>
+            </div>
+
+            <div class="row2">
+              <input id="price" placeholder="Precio"/>
+              <input id="rent" placeholder="Alquiler"/>
+            </div>
+
+            <div class="row2">
+              <input id="x" placeholder="Entrance X"/>
+              <input id="y" placeholder="Entrance Y"/>
+            </div>
+
+            <div class="row2">
+              <input id="z" placeholder="Entrance Z"/>
+              <input id="h" placeholder="Heading"/>
+            </div>
+
+            <input id="note" placeholder="Nota (meta.createdNote)"/>
+
+            <div class="buttons">
+              <button class="btn" id="setCreate">Modo Crear</button>
+              <button class="btn" id="setEdit">Cargar ID</button>
+              <button class="btn good" id="save">Guardar</button>
+              <button class="btn bad" id="del">Eliminar</button>
+            </div>
+
+            <div class="hint">
+              Tip: para crear rápido, ponete en la puerta y copiá coords del F8 / debug (después te hago un “capturar coords”).
+            </div>
+            <div class="out" id="out"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="properties_staff.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<div class="grid">
+  <div class="card">
+    <div class="title">Players Online</div>
+    <div class="text">Seleccioná un jugador para acciones rápidas.</div>
+
+    <div class="actions">
+      <button class="btnSmall" id="btnReload">Actualizar</button>
+      <input class="input" id="q" placeholder="Buscar por ID / nombre..." />
+    </div>
+
+    <div class="meta" id="out"></div>
+    <div class="list" id="list"></div>
+  </div>
+
+  <div class="card">
+    <div class="title">Actions</div>
+    <div class="text">Target seleccionado: <b id="sel">—</b></div>
+
+    <div class="form">
+      <div class="row">
+        <span>Mensaje (warn)</span>
+        <input id="warnMsg" class="input" placeholder="Motivo / aviso..." />
+        <button class="btnSmall" id="btnWarn">Warn</button>
+      </div>
+
+      <div class="row">
+        <span>Kick reason</span>
+        <input id="kickReason" class="input" placeholder="Razón..." />
+        <button class="btnSmall danger" id="btnKick">Kick</button>
+      </div>
+
+      <div class="row">
+        <span>Freeze</span>
+        <select id="freezeState" class="sel">
+          <option value="on">ON</option>
+          <option value="off">OFF</option>
+        </select>
+        <button class="btnSmall" id="btnFreeze">Aplicar</button>
+      </div>
+
+      <div class="row">
+        <span>Teleport</span>
+        <button class="btnSmall" id="btnGoto">Goto</button>
+        <button class="btnSmall" id="btnBring">Bring</button>
+      </div>
+
+      <div class="row">
+        <span>Spectate</span>
+        <button class="btnSmall" id="btnSpectate">Toggle</button>
+      </div>
+    </div>
+
+    <div class="meta" id="out2"></div>
+  </div>
+</div>

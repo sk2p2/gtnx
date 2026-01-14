@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>GTNX Drugs</title>
+  <link rel="stylesheet" href="drugs_ui.css"/>
+</head>
+<body>
+  <div id="app" class="app hidden">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <div class="logo">GTNX</div>
+          <div class="sub" id="title">Contrabando (RP)</div>
+        </div>
+        <div class="meta">
+          <button class="btn ghost" id="close">Cerrar</button>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="main">Sistema</button>
+        <button class="tab" data-tab="dealers">Dealers</button>
+        <button class="tab" data-tab="routes">Rutas</button>
+        <button class="tab" data-tab="effects">Efectos</button>
+      </div>
+
+      <div class="content">
+        <div id="tabMain" class="panel">
+          <div class="bar">
+            <input id="q" placeholder="Buscar…" />
+          </div>
+          <div class="grid">
+            <div class="box">
+              <div class="title">Catálogo</div>
+              <div id="drugs" class="list"></div>
+            </div>
+            <div class="box">
+              <div class="title">Acciones</div>
+              <div id="actions" class="list"></div>
+              <div class="hint">Todo es RP y se valida server-side.</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tabDealers" class="panel hidden">
+          <div class="title">Dealers</div>
+          <div id="dealers" class="list"></div>
+        </div>
+
+        <div id="tabRoutes" class="panel hidden">
+          <div class="title">Rutas</div>
+          <div id="routes" class="list"></div>
+          <div class="foot">
+            <button class="btn" id="routeAdvance">Avanzar paso (demo)</button>
+          </div>
+          <div class="hint">Después lo conectamos a blips/zonas reales.</div>
+        </div>
+
+        <div id="tabEffects" class="panel hidden">
+          <div class="title">Efectos activos</div>
+          <div id="effects" class="list"></div>
+        </div>
+      </div>
+
+      <div class="out" id="out"></div>
+    </div>
+  </div>
+
+  <script src="drugs_ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+GTNX_CHAT_SRV = GTNX_CHAT_SRV or {}
+
+RegisterCommand('sc', function(src, args)
+  local msg = table.concat(args, ' ')
+  local ok, clean = GTNX_CHAT_SRV.CanSend(src, msg)
+  if not ok then return end
+  GTNX_CHAT_SRV.Route(src, 'staff', clean)
+end, false)
